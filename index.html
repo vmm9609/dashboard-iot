@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard IoT - ESP32</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <h1>Sistema IoT - Monitoreo ESP32</h1>
+
+  <div class="grid">
+
+    <div class="card">
+      <h2>Temperatura Actual</h2>
+      <p class="value" id="tempValue">-- °C</p>
+      <canvas id="tempChart"></canvas>
+    </div>
+
+    <div class="card">
+      <h2>Humedad Actual</h2>
+      <p class="value" id="humValue">-- %</p>
+      <canvas id="humChart"></canvas>
+    </div>
+
+    <div class="card">
+      <h2>Nivel de Luz (LDR)</h2>
+      <p class="value" id="lightValue">--</p>
+      <canvas id="lightChart"></canvas>
+    </div>
+
+    <div class="card-large">
+      <h2>Estado de Flama</h2>
+      <p class="flame" id="flameState">--</p>
+    </div>
+
+  </div>
+
+  <p id="updateText">Actualizando...</p>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
